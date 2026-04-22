@@ -90,4 +90,6 @@ Five open problems I'm actively chasing:
 
 _From strategy to deployment. From prototype to production. From complexity to clarity._
 
+<sub>⚙️ Built in the paddock. Deployed on race day.</sub>
+
 </div>
