@@ -33,6 +33,7 @@ _I don't build AI demos. I engineer systems that ship — and scale._
 ▸ Multilingual fine-tuning            │ Arabic · Turkish · English
 ▸ Cross-provider model benchmarking   │ frontier LLMs · checkpoint recovery
 ▸ End-to-end enrichment pipelines     │ parallel agent graphs · full trace
+▸ Production LLM guardrails            │ tiered defense · chaos-tested · fail-open
 ```
 
 ---
